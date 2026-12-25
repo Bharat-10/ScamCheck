@@ -1,4 +1,5 @@
-const BASE = import.meta.env.VITE_API_URL ?? 'http://localhost:8080'
+// online the page and the backend share one address
+const BASE = import.meta.env.DEV ? 'http://localhost:8080' : ''
 
 export async function checkMessage(message, language) {
   const res = await fetch(`${BASE}/api/check`, {

@@ -80,6 +80,13 @@ npm run dev
 
 Open http://localhost:5173. Backend tests: `mvn test`
 
+To run both from one address, like the online version:
+
+```
+docker build -t scamcheck .
+docker run -p 8080:8080 -e GROQ_API_KEY=your_key scamcheck
+```
+
 To train the model again, get the files listed in [ml/data/README.md](ml/data/README.md), then:
 
 ```
