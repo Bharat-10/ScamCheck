@@ -3,6 +3,8 @@
 Paste an SMS or WhatsApp message, or add a screenshot, and find out if it looks like a scam.
 ScamCheck gives a risk score, marks the risky parts, explains them in English or Hindi, and says what to do next.
 
+**Try it: https://scamcheck-mpff.onrender.com** (on a free server, so the first visit can take about a minute)
+
 Built for people in India, where many scams come as fake KYC, UPI refund, courier and job messages.
 
 ![Result page](docs/result.png)
