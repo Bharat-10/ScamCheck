@@ -1,0 +1,146 @@
+{
+  "model": "google/muril-base-cased",
+  "runs": [
+    {
+      "seed": 1,
+      "cut": 0.9299604296684265,
+      "test": {
+        "f1": 0.9090909090909091,
+        "precision": 0.9680284191829485,
+        "recall": 0.8569182389937107,
+        "false_alarm_rate": 0.015241320914479255,
+        "pr_auc": 0.9768647286979657
+      },
+      "synthetic_check": {
+        "f1": 0.88125,
+        "precision": 0.8493975903614458,
+        "recall": 0.9155844155844156,
+        "false_alarm_rate": 0.1497005988023952,
+        "pr_auc": 0.9309151117456387
+      },
+      "flagged_by_source": {
+        "ads_india": 0.05042016806722689,
+        "chat_india": 0.012448132780082987,
+        "chat_uk": 0.010962241169305725,
+        "scam_abroad": 0.8705440900562852,
+        "scam_india": 0.7864077669902912
+      }
+    },
+    {
+      "seed": 2,
+      "cut": 0.9501358270645142,
+      "test": {
+        "f1": 0.9095477386934674,
+        "precision": 0.9731182795698925,
+        "recall": 0.8537735849056604,
+        "false_alarm_rate": 0.012701100762066046,
+        "pr_auc": 0.9705494413788351
+      },
+      "synthetic_check": {
+        "f1": 0.8653846153846154,
+        "precision": 0.8544303797468354,
+        "recall": 0.8766233766233766,
+        "false_alarm_rate": 0.1377245508982036,
+        "pr_auc": 0.8982961186566023
+      },
+      "flagged_by_source": {
+        "ads_india": 0.025210084033613446,
+        "chat_india": 0.016597510373443983,
+        "chat_uk": 0.0097442143727162,
+        "scam_abroad": 0.8555347091932458,
+        "scam_india": 0.8446601941747572
+      }
+    },
+    {
+      "seed": 3,
+      "cut": 0.944250762462616,
+      "test": {
+        "f1": 0.9130434782608695,
+        "precision": 0.975,
+        "recall": 0.8584905660377359,
+        "false_alarm_rate": 0.011854360711261643,
+        "pr_auc": 0.9778533629343814
+      },
+      "synthetic_check": {
+        "f1": 0.8701298701298701,
+        "precision": 0.8701298701298701,
+        "recall": 0.8701298701298701,
+        "false_alarm_rate": 0.11976047904191617,
+        "pr_auc": 0.9367993432632785
+      },
+      "flagged_by_source": {
+        "ads_india": 0.03361344537815126,
+        "chat_india": 0.008298755186721992,
+        "chat_uk": 0.0097442143727162,
+        "scam_abroad": 0.8686679174484052,
+        "scam_india": 0.8058252427184466
+      }
+    }
+  ],
+  "test": {
+    "f1": {
+      "mean": 0.911,
+      "std": 0.002
+    },
+    "precision": {
+      "mean": 0.972,
+      "std": 0.004
+    },
+    "recall": {
+      "mean": 0.856,
+      "std": 0.002
+    },
+    "false_alarm_rate": {
+      "mean": 0.013,
+      "std": 0.002
+    },
+    "pr_auc": {
+      "mean": 0.975,
+      "std": 0.004
+    }
+  },
+  "synthetic_check": {
+    "f1": {
+      "mean": 0.872,
+      "std": 0.008
+    },
+    "precision": {
+      "mean": 0.858,
+      "std": 0.011
+    },
+    "recall": {
+      "mean": 0.887,
+      "std": 0.025
+    },
+    "false_alarm_rate": {
+      "mean": 0.136,
+      "std": 0.015
+    },
+    "pr_auc": {
+      "mean": 0.922,
+      "std": 0.021
+    }
+  },
+  "flagged_by_source": {
+    "ads_india": {
+      "mean": 0.036,
+      "std": 0.013
+    },
+    "chat_india": {
+      "mean": 0.012,
+      "std": 0.004
+    },
+    "chat_uk": {
+      "mean": 0.01,
+      "std": 0.001
+    },
+    "scam_abroad": {
+      "mean": 0.865,
+      "std": 0.008
+    },
+    "scam_india": {
+      "mean": 0.812,
+      "std": 0.03
+    }
+  }
+}

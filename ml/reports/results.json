@@ -1,0 +1,152 @@
+{
+  "campaign_split": {
+    "naive bayes, words": {
+      "val_f1": 0.952,
+      "f1": 0.897,
+      "f1_range": [
+        0.872,
+        0.919
+      ],
+      "precision": 0.954,
+      "recall": 0.846,
+      "false_alarm_rate": 0.022,
+      "pr_auc": 0.968,
+      "brier": 0.052
+    },
+    "linear svm, words": {
+      "val_f1": 0.932,
+      "f1": 0.907,
+      "f1_range": [
+        0.888,
+        0.926
+      ],
+      "precision": 0.973,
+      "recall": 0.849,
+      "false_alarm_rate": 0.0127,
+      "pr_auc": 0.973,
+      "brier": 0.0466
+    },
+    "logistic, words": {
+      "val_f1": 0.936,
+      "f1": 0.908,
+      "f1_range": [
+        0.888,
+        0.929
+      ],
+      "precision": 0.97,
+      "recall": 0.854,
+      "false_alarm_rate": 0.0144,
+      "pr_auc": 0.978,
+      "brier": 0.0402
+    },
+    "logistic, words + letters": {
+      "val_f1": 0.936,
+      "f1": 0.899,
+      "f1_range": [
+        0.88,
+        0.92
+      ],
+      "precision": 0.957,
+      "recall": 0.847,
+      "false_alarm_rate": 0.0203,
+      "pr_auc": 0.972,
+      "brier": 0.0433
+    }
+  },
+  "random_split_same_model": {
+    "f1": 0.946,
+    "f1_range": [
+      0.933,
+      0.958
+    ],
+    "precision": 0.945,
+    "recall": 0.946,
+    "false_alarm_rate": 0.0292,
+    "pr_auc": 0.985,
+    "brier": 0.0303
+  },
+  "campaign_split_at_0.5": {
+    "f1": 0.921,
+    "f1_range": [
+      0.899,
+      0.941
+    ],
+    "precision": 0.931,
+    "recall": 0.912,
+    "false_alarm_rate": 0.0364,
+    "pr_auc": 0.978,
+    "brier": 0.0402
+  },
+  "best_on_validation": "naive bayes, words",
+  "exported": {
+    "model": "logistic, words",
+    "cut": 0.7016,
+    "by_source": {
+      "ads_india": {
+        "n": 119,
+        "flagged": 0.084
+      },
+      "chat_india": {
+        "n": 241,
+        "flagged": 0.012
+      },
+      "chat_uk": {
+        "n": 821,
+        "flagged": 0.005
+      },
+      "scam_abroad": {
+        "n": 533,
+        "flagged": 0.865
+      },
+      "scam_india": {
+        "n": 103,
+        "flagged": 0.796
+      }
+    }
+  },
+  "challenge_hand_written": {
+    "n": 120,
+    "caught": 0.75,
+    "false_alarms": 0.2
+  },
+  "synthetic_check": {
+    "f1": 0.89,
+    "f1_range": [
+      0.85,
+      0.924
+    ],
+    "precision": 0.89,
+    "recall": 0.89,
+    "false_alarm_rate": 0.1018,
+    "pr_auc": 0.961,
+    "brier": 0.0984
+  },
+  "challenge_without_synthetic": {
+    "caught": 0.717,
+    "false_alarms": 0.483
+  },
+  "without_synthetic": {
+    "f1": 0.913,
+    "f1_range": [
+      0.891,
+      0.934
+    ],
+    "precision": 0.963,
+    "recall": 0.868,
+    "false_alarm_rate": 0.0178,
+    "pr_auc": 0.979,
+    "brier": 0.0372
+  },
+  "synthetic_check_without_synthetic": {
+    "f1": 0.66,
+    "f1_range": [
+      0.603,
+      0.718
+    ],
+    "precision": 0.521,
+    "recall": 0.903,
+    "false_alarm_rate": 0.7665,
+    "pr_auc": 0.594,
+    "brier": 0.409
+  }
+}
